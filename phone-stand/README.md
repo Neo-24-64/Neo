@@ -15,7 +15,7 @@ passage pour le câble de charge intégré dans la base.
 |---|---|
 | Dimensions | 85 × 70 × 80 mm (profondeur × largeur × hauteur) |
 | Inclinaison du téléphone | 30° depuis la verticale (écran à 60°) |
-| Volume matière | ≈ 90 cm³ (~75 g en PLA) |
+| Volume matière | ≈ 45 g de PLA en 0,20 mm, 2 parois, remplissage 15 % (~111 g à 100 % plein) |
 | Passages câble | Fente traversante 31 × 20 mm sous le téléphone + canal 3,5 mm de haut sous la base, ouvert vers l'arrière |
 
 Le téléphone (épaisseur jusqu'à ~9 mm avec coque) repose sur la base, bloqué

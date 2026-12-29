@@ -1,5 +1,17 @@
 # NEOCRAFT
 
+## RIVAGES D’AMBRE — Port-Soleil 4.8
+
+Un nouveau prototype FPS 3D original en Three.js est disponible dans [`port-soleil/`](port-soleil/README.md). Il ne modifie pas le jeu NeoCraft ci-dessous.
+
+```bash
+cd port-soleil
+npm install
+npm run dev
+```
+
+## NeoCraft — prototype original
+
 Prototype de jeu de survie en blocs jouable directement dans un navigateur, sans dépendance ni compilation.
 
 ## Lancer le jeu

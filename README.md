@@ -10,6 +10,10 @@ npm install
 npm run dev
 ```
 
+### Version Godot 4.x
+
+L’archive **[`port-soleil-godot.zip`](port-soleil-godot.zip)** contient le port GDScript à ouvrir dans Godot 4.8. Décompresse-la, importe `project.godot`, ouvre `scenes/main.tscn` et appuie sur **F5**. Les instructions et les limites du port sont dans [`port-soleil-godot/README.md`](port-soleil-godot/README.md).
+
 ## NeoCraft — prototype original
 
 Prototype de jeu de survie en blocs jouable directement dans un navigateur, sans dépendance ni compilation.

@@ -1,10 +1,10 @@
 # Rivages d’Ambre — Port-Soleil pour Unreal Engine
 
-Projet source **Unreal Engine 5 / C++** original. Le GameMode génère la ville procéduralement au lancement ; aucun asset `.uasset` ou `.umap` personnalisé n’est requis.
+Projet source **Unreal Engine 5.9 / C++** original. Le GameMode génère la ville procéduralement au lancement ; aucun asset `.uasset` ou `.umap` personnalisé n’est requis.
 
 ## Ouvrir et compiler
 
-1. Installer Unreal Engine 5.3 ou une version supérieure avec le composant C++.
+1. Installer Unreal Engine 5.9 avec le composant C++.
 2. Ouvrir `PortSoleil.uproject`.
 3. Laisser Unreal compiler le module `PortSoleil`, ou compiler la cible `PortSoleilEditor` dans l’IDE.
 4. Appuyer sur **Play**. `DefaultEngine.ini` utilise la map Engine `Entry` et le GameMode `PortSoleilGameMode`, qui construit le monde et prend possession du joueur.

@@ -14,6 +14,10 @@ npm run dev
 
 L’archive **[`port-soleil-godot.zip`](port-soleil-godot.zip)** contient le port GDScript à ouvrir dans Godot 4.8. Décompresse-la, importe `project.godot`, ouvre `scenes/main.tscn` et appuie sur **F5**. Les instructions et les limites du port sont dans [`port-soleil-godot/README.md`](port-soleil-godot/README.md).
 
+### Version Unreal Engine 5
+
+L’archive **[`port-soleil-unreal.zip`](port-soleil-unreal.zip)** contient le projet source C++ à ouvrir avec Unreal Engine 5.3 ou supérieur, puis à compiler. Le GameMode génère la ville au lancement. Unreal n’étant pas disponible dans le sandbox, cette version n’a pas été testée dans l’éditeur ; consulte [`port-soleil-unreal/README.md`](port-soleil-unreal/README.md).
+
 ## NeoCraft — prototype original
 
 Prototype de jeu de survie en blocs jouable directement dans un navigateur, sans dépendance ni compilation.

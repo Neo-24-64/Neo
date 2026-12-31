@@ -18,6 +18,10 @@ L’archive **[`port-soleil-godot.zip`](port-soleil-godot.zip)** contient le por
 
 L’archive **[`port-soleil-unreal-5.9.zip`](port-soleil-unreal-5.9.zip)** contient le projet source C++ à ouvrir avec Unreal Engine 5.9, puis à compiler. Le GameMode génère la ville au lancement. Unreal n’étant pas disponible dans le sandbox, cette version n’a pas été testée dans l’éditeur ; consulte [`port-soleil-unreal/README.md`](port-soleil-unreal/README.md) et [`port-soleil-unreal/OPEN_ME.txt`](port-soleil-unreal/OPEN_ME.txt).
 
+### Version Unity 2022.3 LTS
+
+L’archive **[`port-soleil-unity.zip`](port-soleil-unity.zip)** contient le projet Unity C# à ouvrir avec Unity Hub. Ouvre le dossier `port-soleil-unity`, attends l’import, puis ouvre `Assets/Scenes/Main.unity` et appuie sur **Play**. Unity n’étant pas disponible dans le sandbox, cette version n’a pas été compilée dans l’éditeur ; consulte [`port-soleil-unity/README.md`](port-soleil-unity/README.md).
+
 ## NeoCraft — prototype original
 
 Prototype de jeu de survie en blocs jouable directement dans un navigateur, sans dépendance ni compilation.

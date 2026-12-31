@@ -1,0 +1,9 @@
+PORT-SOLEIL — UNITY 2022.3 LTS
+
+1. Décompresser entièrement l'archive.
+2. Dans Unity Hub, choisir Open et sélectionner le dossier port-soleil-unity.
+3. Attendre l'import initial.
+4. Ouvrir Assets/Scenes/Main.unity puis appuyer sur Play.
+
+Le projet n'a pas été compilé dans Unity dans le sandbox.
+Si l'import ou la compilation échoue, copier le message exact de la Console Unity.

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101a20" />
+    <title>Rivages d’Ambre — Port-Soleil</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game" aria-label="Jeu 3D Rivages d’Ambre"></canvas>
+
+      <section id="landing" class="overlay landing">
+        <div class="landing-card">
+          <p class="eyebrow">PORT-SOLEIL · VERSION 4.8</p>
+          <h1>RIVAGES<br /><span>D’AMBRE</span></h1>
+          <p class="lead">Un hangar au bord de la mer. Des drones dans le brouillard.<br />Une ville entière à explorer.</p>
+          <button id="startButton" class="primary">Entrer dans Port-Soleil</button>
+          <div class="landing-meta"><span>PROTOTYPE JOUABLE</span><span>THREE.JS</span><span>FR</span></div>
+        </div>
+        <div class="controls-card">
+          <p class="eyebrow">COMMANDES</p>
+          <div><kbd>ZQSD</kbd><span>Se déplacer</span></div>
+          <div><kbd>Souris</kbd><span>Regarder / tirer</span></div>
+          <div><kbd>Maj</kbd><span>Courir</span></div>
+          <div><kbd>E</kbd><span>Entrer / sortir / interagir</span></div>
+          <div><kbd>F</kbd><span>Lampe du fusil</span></div>
+          <div><kbd>Échap</kbd><span>Pause</span></div>
+        </div>
+      </section>
+
+      <section id="hud" class="hidden" aria-label="Interface du jeu">
+        <header class="topbar">
+          <div class="brand-small"><span class="brand-mark">◆</span><div><strong>RIVAGES D’AMBRE</strong><small id="zoneLabel">HANGAR DE LA CÔTE</small></div></div>
+          <div class="top-actions"><button id="saveButton" title="Sauvegarder">SAUVEGARDER</button><button id="pauseButton" title="Pause">Ⅱ</button></div>
+        </header>
+
+        <aside class="mission-panel">
+          <p class="eyebrow">MISSION PRINCIPALE</p>
+          <strong id="missionTitle">Premier contact</strong>
+          <p id="missionText">Abats les drones du hangar</p>
+          <div class="mission-progress"><i id="missionProgress"></i></div>
+          <small id="missionCount">0 / 3 drones</small>
+        </aside>
+
+        <aside class="minimap-panel">
+          <div class="minimap-title"><span>PORT-SOLEIL</span><small id="coordinates">0 · 0</small></div>
+          <canvas id="minimap" width="220" height="220" aria-label="Mini-carte"></canvas>
+          <div class="minimap-legend"><span><i class="legend-player"></i>VOUS</span><span><i class="legend-objective"></i>OBJECTIF</span></div>
+        </aside>
+
+        <div id="crosshair" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+        <div id="hitMarker" aria-hidden="true">×</div>
+        <div id="interaction" class="hidden"><kbd>E</kbd><span></span></div>
+        <div id="toast" role="status" aria-live="polite"></div>
+        <div id="damage"></div>
+
+        <footer class="bottom-hud">
+          <div class="vitals"><span class="eyebrow">SANTÉ</span><div class="health-track"><i id="healthBar"></i></div><strong id="healthValue">100</strong></div>
+          <div class="weapon-info"><span class="eyebrow" id="vehicleLabel">FUSIL · CALIBRE 6,5</span><strong id="ammoValue">24 <small>/ ∞</small></strong><span id="weaponHint">CLIC GAUCHE POUR TIRER</span></div>
+          <div class="wallet"><span class="eyebrow">ARGENT</span><strong id="moneyValue">$ 250</strong></div>
+        </footer>
+      </section>
+
+      <section id="pauseMenu" class="overlay hidden">
+        <div class="menu-card">
+          <p class="eyebrow">PORT-SOLEIL</p>
+          <h2>Pause</h2>
+          <button id="resumeButton" class="primary">Reprendre</button>
+          <label>Qualité graphique<select id="qualitySelect"><option value="low">Fluide</option><option value="medium">Équilibrée</option><option value="high">Cinéma</option></select></label>
+          <label>Sensibilité <output id="sensitivityValue">1.0</output><input id="sensitivityInput" type="range" min="0.3" max="2" step="0.1" value="1" /></label>
+          <button id="saveMenuButton" class="secondary">Sauvegarder la partie</button>
+          <button id="restartButton" class="secondary">Recommencer</button>
+          <p class="menu-note">La souris est libérée pendant la pause.</p>
+        </div>
+      </section>
+
+      <section id="sleepScreen" class="overlay hidden"><div><p class="eyebrow">MAISON D’AMBRE</p><h2>La nuit porte ses fruits.</h2><p>Temps avancé · santé restaurée · partie sauvegardée</p></div></section>
+      <div id="loading" class="overlay"><div class="loader"><span class="brand-mark">◆</span><p>Construction de Port-Soleil…</p></div></div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

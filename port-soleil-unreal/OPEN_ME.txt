@@ -1,0 +1,12 @@
+PORT-SOLEIL — UNREAL ENGINE 5.9
+
+1. Décompresser entièrement port-soleil-unreal-5.9.zip avant d'ouvrir le projet.
+2. Dans Unreal Engine 5.9, choisir File > Open Project.
+3. Sélectionner port-soleil-unreal/PortSoleil.uproject.
+4. Laisser Unreal compiler le module C++ si une invitation apparaît.
+5. Ouvrir Play dans l'éditeur.
+
+Ce projet est un source C++ blockout. Il n'a pas été compilé dans Unreal 5.9 dans le sandbox.
+Si l'ouverture ou la compilation échoue, copier le message d'erreur exact et le contenu de:
+Saved/Logs/PortSoleil.log
+dans le dossier du projet, puis les transmettre pour diagnostic.
